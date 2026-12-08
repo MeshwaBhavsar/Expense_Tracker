@@ -1,0 +1,49 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:1-415
+INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:1-415
+INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:1-415
+INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:1-415
+	package
+		INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:70-404
+INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:70-404
+	android:extractNativeLibs
+		INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:115-146
+	android:allowBackup
+		ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:147-174
+	android:theme
+		ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:83-114
+activity#com.example.expensetracker.MainActivity
+ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:175-390
+	android:exported
+		ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:214-237
+	android:name
+		ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:185-213
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:238-379
+action#android.intent.action.MAIN
+ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:253-304
+	android:name
+		ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:261-302
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:304-363
+	android:name
+		ADDED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml:1:314-361
+uses-sdk
+INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\USER\Downloads\ExpenseTrackerReference\app\src\main\AndroidManifest.xml
